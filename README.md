@@ -1,2 +1,3 @@
-# next-recommendation-engine-vjkq
-AI-powered recommendation system for modern development workflows
+# Next Recommendation Engine Vjkq
+
+A AI-powered recommendation system for modern development workflows.
